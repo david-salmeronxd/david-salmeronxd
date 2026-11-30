@@ -1,5 +1,5 @@
-## como que la IA me robo mi trabajo no mame
-<img src="./me.gif" width="100%" alt="Banner"/>
+## Yo y mi T490 carreando el modulo
+<img src="./idk.jpeg" width="100%" alt="Banner"/>
 
 
 <!--
